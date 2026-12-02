@@ -1,0 +1,13 @@
+Alumno_ID,Horas_Estudio_Sem,Promedio_Calif,Perfil_Academico
+ALU-001,2,5.8,Riesgo Reprobación
+ALU-002,3,6.2,Rezago
+ALU-003,1,5.5,Riesgo Reprobación
+ALU-004,3,6.0,Rezago
+ALU-005,25,9.6,Excelencia
+ALU-006,28,9.8,Becario
+ALU-007,24,9.5,Excelencia
+ALU-008,30,9.9,Becario
+ALU-009,12,8.0,Regular
+ALU-010,14,8.2,Cumplido
+ALU-011,11,7.8,Regular
+ALU-012,13,8.1,Cumplido
